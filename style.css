@@ -1,0 +1,303 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: inter;
+  text-decoration: none;
+}
+
+select {
+  border: none;
+}
+button {
+  border: none;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+#header {
+  padding: 30px 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header h4 {
+  color: #1d2830;
+  font-size: 24;
+  font-weight: 400px;
+  font-family: jossefin sans;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a,
+select {
+  font-size: 16px;
+  font-weight: 400;
+  color: #35414b;
+}
+.header-btns {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.header-btns a {
+  font-size: 16px;
+  font-weight: 400;
+  color: #35414b;
+}
+.header-btns button {
+  width: 169px;
+  height: 48px;
+  background-color: #794cff;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+#hero {
+  padding: 40px 0;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.hero-top {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.hero-top h4 {
+  background-color: #81c43b;
+  width: 108px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 100px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.hero-top a {
+  font-size: 16px;
+  font-weight: 400;
+  color: #35414b;
+  width: 209px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f9eb;
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+
+.hero h1 {
+  font-size: 64;
+  font-weight: 600;
+  color: #35414b;
+  width: 760px;
+  line-height: 72px;
+  text-align: center;
+}
+
+.hero p {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4e5a65;
+  left: 24px;
+  width: 505px;
+  text-align: center;
+}
+
+.hero-btns {
+  display: flex;
+}
+
+.hero-btns input {
+  width: 319px;
+  height: 52px;
+  border: 1px solid;
+  margin-left: 25%;
+}
+
+.hero-btns input::placeholder {
+  padding-left: 20px;
+}
+
+.hero-btns button {
+  width: 166px;
+  height: 52px;
+  background-color: #794cff;
+}
+
+.google h1 {
+  font-family: inter;
+  text-align: center;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 16px;
+  color: #4e5a65;
+}
+
+.photo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 25px;
+}
+
+#time {
+  padding: 50px 0;
+}
+
+.time {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.box {
+  width: 372px;
+  height: 100px;
+  padding: 15px 11px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.boxes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.box h3 {
+  font-weight: 600;
+  font-size: 18px;
+  color: #35414b;
+}
+
+.box p {
+  font-size: 16px;
+  font-weight: 400;
+  width: 308px;
+  color: #4e5a65;
+}
+
+.box:hover {
+  background-color: #f6f3fc;
+  border-left: 8px solid #794cff;
+}
+
+#service {
+  padding: 50px o;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.service h1 {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 600;
+  color: #35414b;
+}
+
+.service-block {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.block {
+  margin: 16px;
+  width: 315px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 10px 7px;
+}
+
+.img-div {
+  background-color: #fef6ee;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+#flesh {
+  background-color: #fbfafe;
+  border-bottom: 1px solid #c9c9c9;
+  padding: 80px 0;
+}
+.flesh {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.flesh-text h1 {
+  font-size: 40px;
+  font-weight: 600;
+  width: 350px;
+  color: #35414b;
+}
+.flesh-text p {
+  font-size: 16px;
+  font-weight: 400;
+  width: 413px;
+  padding-block: 25px;
+}
+.flesh-text button {
+  background-color: #796eff;
+  width: 164px;
+  height: 52px;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.love {
+  padding: 70px 0;
+}
+
+.love h1 {
+  font-family: inter;
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 48px;
+  color: #35414b;
+
+  text-align: center;
+}
+
+.love p {
+  width: 543px;
+  height: 96px;
+  color: #4e5a65;
+  font-family: inter;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  margin-left: 25%;
+  text-align: center;
+}
